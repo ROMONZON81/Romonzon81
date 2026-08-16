@@ -1,4 +1,3 @@
-
 #EXTM3U 
 #EXTINF:-1 tvg-id="" tvg-name="01 | AMERICA TV ARG" tvg-logo="https://iconape.com/wp-content/png_logo_vector/america-tv-logo.png" group-title="ARGENTINA",America TV
 http://138.59.227.20:8000/play/a094/index.m3u8
@@ -10,10 +9,10 @@ http://138.59.227.20:8000/play/a095/index.m3u8
 http://138.59.227.20:8000/play/a08k/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="04 | TELEFE ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="ARGENTINA",Telefe
-http://138.59.227.20:8000/play/a08a/index.m3u8
+http://181.224.255.210:8001/play/a0q5/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="05 | EL TRECE ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Logo_Canal_13_200_8.png" group-title="ARGENTINA",El Trece
-http://138.59.227.20:8000/play/a07b/index.m3u8
+http://190.108.83.69:8000/play/a01d/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="06 | CIUDAD MAGAZINE ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Ciudad_magazine_logo.png" group-title="ARGENTINA",Ciudad Magazine
 http://duketv.org/live/FranciscoMunoz/wtsm5YdFYP/712732.ts
@@ -52,16 +51,16 @@ http://138.59.227.20:8000/play/a07f/index.m3u8
 http://138.59.227.20:8000/play/a06x/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="18 | ESPN ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/ESPN_logos.png" group-title="ARGENTINA",ESPN
-http://138.59.227.20:8000/play/a099/index.m3u8
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="19 | ESPN 2 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="ARGENTINA",ESPN 2
-http://138.59.227.20:8000/play/a098/index.m3u8
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="20 | ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/ESPN3_logo.svg/3840px-ESPN3_logo.svg.png" group-title="ARGENTINA",ESPN 3
-http://138.59.227.20:8000/play/a09a/index.m3u8
+http://45.5.118.152:8000/play/a005/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="21 | ESPN 4 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/3840px-ESPN_4_logo.svg.png" group-title="ARGENTINA",ESPN 4
-http://138.59.227.20:8000/play/a084/index.m3u8
+http://45.5.118.152:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="22 | FOX SPORTS" tvg-logo="https://dnqt2wx2urq99.cloudfront.net/ondirectv/LOGOS/Canales/AR/605.png" group-title="ARGENTINA",Fox Sports
 http://138.59.227.20:8000/play/a085/index.m3u8
@@ -82,28 +81,28 @@ http://138.59.227.20:8000/play/a05t/index.m3u8
 http://138.59.227.20:8000/play/a06w/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="28 | NICKELODEON" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/nickelodeon-mediano.png" group-title="ARGENTINA",Nickelodeon
-http://138.59.227.20:8000/play/a08y/index.m3u8
+http://181.224.255.210:8001/play/a0ol/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="29 | CARTOON NETWORK ᴴᴰ" tvg-logo="https://brandlogovector.com/wp-content/uploads/2021/03/Cartoon-Network-CN-Logo.png" group-title="ARGENTINA",Cartoon Network
-http://138.59.227.20:8000/play/a083/index.m3u8
+http://45.5.118.152:8000/play/a0bl/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="30 | DREAMWORK" tvg-logo="https://logos-world.net/wp-content/uploads/2020/12/DreamWorks-Animation-Logo.png" group-title="ARGENTINA",Dreamwork
 http://190.238.43.117:9000/play/a0iq/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="31 | DISCOVERY KIDS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/3840px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="ARGENTINA",Discovery Kids
-http://138.59.227.20:8000/play/a07r/index.m3u8
+http://45.5.118.152:8000/play/a05f/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="32 | DISNEY JR." tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/1280px-2024_Disney_Jr._Logo.svg.png" group-title="ARGENTINA",Disney Jr
-http://138.59.227.20:8000/play/a08x/index.m3u8
+http://45.5.118.152:8000/play/a01n/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="33 | BABY TV" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/baby_latinoamerica-mediano.png" group-title="ARGENTINA",Baby Tv
-http://138.59.227.20:8000/play/a06j/index.m3u8
+http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="34 | TOONCAST" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tooncast-mediano.png" group-title="ARGENTINA",Tooncast
 http://45.5.118.152:8000/play/a048/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="35 | NICK JRᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="ARGENTINA",Nick Jr
-http://138.59.227.20:8000/play/a07s/index.m3u8
+http://181.224.255.210:8001/play/a0mm/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="36 | CINEAR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Cine.Ar_logo.svg/1280px-Cine.Ar_logo.svg.png" group-title="ARGENTINA",CineAr
 http://138.59.227.20:8000/play/a069/index.m3u8
@@ -112,28 +111,28 @@ http://138.59.227.20:8000/play/a069/index.m3u8
 http://138.59.227.20:8000/play/a066/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="38 | CINEMAX ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cinemax_LA.png" group-title="ARGENTINA",Cinemax
-http://138.59.227.20:8000/play/a08r/index.m3u8
+http://181.224.255.210:8001/play/a0mk/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="39 | SPACE ᴴᴰ" tvg-logo="https://logodownload.org/wp-content/uploads/2018/11/canal-space-logo.png" group-title="ARGENTINA",Space
-http://138.59.227.20:8000/play/a071/index.m3u8
+http://45.5.118.152:8000/play/a01t/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="40 | STAR CHANNEL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Star_Channel_2023.svg/1280px-Star_Channel_2023.svg.png" group-title="ARGENTINA",Star Channel
-http://138.59.227.20:8000/play/a087/index.m3u8
+http://45.5.118.152:8000/play/a04m/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="41 | CINECANAL HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/Cinecanal_1995.png" group-title="ARGENTINA",Cinecanal
-http://138.59.227.20:8000/play/a089/index.m3u8
+http://181.224.255.210:8001/play/a0ob/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="42 | TNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/TNT-oficial.png" group-title="ARGENTINA",TNT
-http://138.59.227.20:8000/play/a08b/index.m3u8
+http://45.5.118.152:8000/play/a021/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="43 | TNT SERIES ᴴᴰ" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/tnt_series-mediano.png" group-title="ARGENTINA",TNT Series
-http://138.59.227.20:8000/play/a08c/index.m3u8
+http://45.5.118.152:8000/play/a01u/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="44 | STUDIO UNIVERSAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/3840px-Logo_Studio_Universal.svg.png" group-title="ARGENTINA",Studio Universal
-http://138.59.227.20:8000/play/a067/index.m3u8
+http://45.5.118.152:8000/play/a02d/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="45 | EUROPA EUROPA" tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/LOGOS-EE-azul-con-europa-sobre-blanco.png" group-title="ARGENTINA",Europa Europa
-http://138.59.227.20:8000/play/a07t/index.m3u8
+http://181.224.255.210:8001/play/a0qx/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="46 | HBO" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/01/logo-HBO.png" group-title="ARGENTINA",HBO
 http://45.5.118.152:8000/play/a0bm/index.m3u8
@@ -157,7 +156,7 @@ http://138.59.227.20:8000/play/a07p/index.m3u8
 http://190.238.43.117:9000/play/a0ei/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="53 | UNIVERSAL" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/49/Universal_Pictures_logo_2.png" group-title="ARGENTINA",Universal
-http://138.59.227.20:8000/play/a09i/index.m3u8
+http://181.224.255.210:8001/play/a0lp/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="54 | UNIVERSAL PREMIERE" tvg-logo="https://i.ibb.co/NCKFnDN/UNIVERSALPRE.png" group-title="ARGENTINA",Universal Premiere
 http://45.5.118.152:8000/play/a0dn/index.m3u8
@@ -169,31 +168,31 @@ http://45.5.118.152:8000/play/a0dp/index.m3u8
 http://181.119.215.61:8000/play/a0kt/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="57 | DISCOVERY H&H" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/H%26h_Logo.svg/3840px-H%26h_Logo.svg.png" group-title="ARGENTINA",Discovery H&H
-http://138.59.227.20:8000/play/a08f/index.m3u8
+http://45.5.118.152:8000/play/a086/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="58 | HGTV ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/HGTV_logo.png" group-title="ARGENTINA",HGTV
-http://138.59.227.20:8000/play/a06o/index.m3u8
+http://181.224.255.210:8001/play/a0mp/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="59 | NATGEO ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National-Geographic-Logo.svg/3840px-National-Geographic-Logo.svg.png" group-title="ARGENTINA",NatGeo
-http://138.59.227.20:8000/play/a09f/index.m3u8
+http://45.5.118.152:8000/play/a01w/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="60 | DISCOVERY CHANNEL ᴴᴰ" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_channel-mediano.png" group-title="ARGENTINA",Discovery Channel
-http://138.59.227.20:8000/play/a08g/index.m3u8
+http://181.224.255.210:8001/play/a0m0/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="61 | ANIMAL PLANET ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png" group-title="ARGENTINA",Animal Planet
 http://45.5.118.152:8000/play/a09l/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="62 | DISCOVERY THEATER ᴴᴰ" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_theater-mediano.png" group-title="ARGENTINA",Discovery Theater
-http://138.59.227.20:8000/play/a074/index.m3u8
+http://45.5.118.152:8000/play/a0dj/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="63 | HISTORY ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png" group-title="ARGENTINA",History
-http://138.59.227.20:8000/play/a090/index.m3u8
+http://45.5.118.152:8000/play/a04h/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="64 | HISTORY 2 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/History2Logo2019.png" group-title="ARGENTINA",History 2
-http://138.59.227.20:8000/play/a06n/index.m3u8
+http://181.224.255.210:8001/play/a0qh/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="65 | DISCOVERY WORLD ᴴᴰ" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/discovery_world-mediano.png" group-title="ARGENTINA",Discovery World
-http://138.59.227.20:8000/play/a076/index.m3u8
+http://181.224.255.210:8001/play/a0lt/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="66 | NAT GEO MUNDO" tvg-logo="https://i.ibb.co/D57vhdZ/24324342545.png" group-title="ARGENTINA",Nat Geo Mundo
 http://duketv.org/live/FranciscoMunoz/wtsm5YdFYP/79489.ts
@@ -217,7 +216,7 @@ http://elpapanatas.space:8080/MelvinPaz/DSpJYBMRBM/422705
 http://138.59.227.20:8000/play/a078/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="72 | PLAYBOY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Play_Boy_TV_logo.svg/3840px-Play_Boy_TV_logo.svg.png" group-title="ARGENTINA",Playboy Tv
-http://138.59.227.20:8000/play/a077/index.m3u8
+http://181.224.255.210:8001/play/a0lo/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="" tvg-name="73 | PLAYBOY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Play_Boy_TV_logo.svg/3840px-Play_Boy_TV_logo.svg.png" group-title="ARGENTINA",Playboy 2
 http://elpapanatas.space:8080/MelvinPaz/DSpJYBMRBM/422707
