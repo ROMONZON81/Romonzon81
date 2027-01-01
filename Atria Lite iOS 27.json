@@ -2,13 +2,12 @@
   "name": "Raul JINSB Repo",
   "description": "455 unique packages from 26 repositories trilingual EN/RU/ZH sorted by function  updated 2027-01-01 15:18 UTC",
   "packages": [
-
 {
       "id": "com.skylo.atrialite",
       "name": "Atria Lite",
       "version": "0.4",
       "author": "Skylo",
-      "description": "Home Screen layout without the lag: columns, rows, icon size, margins, dock, labels and a greeting with the weather. Inspired by Atria by ren7995. / iOS 27. / iOS 27"
+      "description": "Home Screen layout without the lag: columns, rows, icon size, margins, dock, labels and a greeting with the weather. Inspired by Atria by ren7995. / iOS 27. / iOS 27",
       "section": "Home Screen",
       "file": "https://raw.githubusercontent.com/ROMONZON81/Romonzon81/refs/heads/main/Atria%20Lite.json",
       "sha256": "51c13af268a32c3846c34c26ed82a9dc0790e398c026ff79844db1f0c809ff58",
